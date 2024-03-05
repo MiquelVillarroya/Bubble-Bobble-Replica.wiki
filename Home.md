@@ -11,10 +11,11 @@ Miquel Villarroya
 ### Team photo
 
 ## Sections Index
-1. General Analysis
-2. Design
-3. UI
-4. Audio
-5. Art
-6. References
+1. Home
+2. [General Analysis](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/General-Analysis)
+3. [Design](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design)
+4. [UI](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/UI)
+5. [Audio](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Audio)
+6. [Art](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Art)
+7. [References](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/References)
 _Pamtumaca Studios logo_
