@@ -1,10 +1,10 @@
 # Pamtumaca Studios Project 1: _Bubble Bobble_ tribute!
 _Pamtumaca Studios logo_
-## Bubble Bobble
 ## The Team
 Noa Pont
 * Art & Q&A
 * [noapont](https://github.com/noapont)
+## Bubble Bobble
 
 Miquel Villarroya
 * Code & Management
