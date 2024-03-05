@@ -1,4 +1,5 @@
 # Pamtumaca Studios Project 1: _Bubble Bobble_ tribute!
+_Pamtumaca Studios logo_
 ## Bubble Bobble
 ## The Team
 Noa Pont
@@ -18,4 +19,3 @@ Miquel Villarroya
 5. [Audio](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Audio)
 6. [Art](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Art)
 7. [References](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/References)
-_Pamtumaca Studios logo_
