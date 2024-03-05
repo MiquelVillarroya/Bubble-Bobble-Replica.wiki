@@ -13,7 +13,6 @@ Miquel Villarroya
 MISSING: PHOTO
 
 # Bubble Bobble
-## Game Photo
 ## Game Description
 Bubble Bobble is an action-platformer game developed and published by Taito for arcades in 1986, and later released for the NES, the Amiga and a large amount of other consoles throughout the years.
 
