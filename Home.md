@@ -18,7 +18,8 @@ Bubble Bobble is an action-platformer game developed and published by Taito for 
 
 In the game, two dragons, Bub and Bob, set out on an adventure to rescue their girlfriends from a place called the Cave of Monsters, a descending dungeon full of creatures. Bub and Bob must defeat all enemies in each of the 100 levels by trapping them in bubbles, in addition of collecting bonus items which will provide them with higher scores.
 
-![https://64.media.tumblr.com/ea2e19b451c8263d1cc8a5dc9225202e/tumblr_mrbh5seASs1sb6iwko1_1280.gif](shttps://64.media.tumblr.com/ea2e19b451c8263d1cc8a5dc9225202e/tumblr_mrbh5seASs1sb6iwko1_1280.gif)
+![image](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/assets/112554831/e9051be0-d226-490e-8e11-acf48f2107fe.gif)
+
 ## Sections Index
 1. Home
 
