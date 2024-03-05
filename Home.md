@@ -17,7 +17,7 @@ MISSING: PHOTO
 ![image](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/assets/112554831/c06ad8dc-9a20-4b66-9255-5b0d3aec8eb7)
 ### Game Description
 
-# Sections Index
+## Sections Index
 1. Home
 
 2. [General Analysis](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/General-Analysis)
