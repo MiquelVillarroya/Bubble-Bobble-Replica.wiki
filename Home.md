@@ -10,6 +10,7 @@ Miquel Villarroya
 * [Keli11](https://github.com/MiquelVillarroya)
 ### Team photo
 ## Bubble Bobble
+![image](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/assets/112554831/c06ad8dc-9a20-4b66-9255-5b0d3aec8eb7)
 
 ## Sections Index
 1. Home
