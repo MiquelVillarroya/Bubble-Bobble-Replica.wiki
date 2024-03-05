@@ -4,12 +4,12 @@ _Pamtumaca Studios logo_
 Noa Pont
 * Art & Q&A
 * [noapont](https://github.com/noapont)
-## Bubble Bobble
 
 Miquel Villarroya
 * Code & Management
 * [Keli11](https://github.com/MiquelVillarroya)
 ### Team photo
+## Bubble Bobble
 
 ## Sections Index
 1. Home
