@@ -1,7 +1,7 @@
 # Pamtumaca Studios Project 1: _Bubble Bobble_ tribute!
 MISSING: LOGO
 _Pamtumaca Studios logo_
-## The Team
+# The Team
 Noa Pont
 * Art & Q&A
 * [noapont](https://github.com/noapont)
@@ -9,15 +9,15 @@ Noa Pont
 Miquel Villarroya
 * Code & Management
 * [Keli11](https://github.com/MiquelVillarroya)
-### Team photo
+## Team photo
 MISSING: PHOTO
 
-## Bubble Bobble
-### Game Photo
+# Bubble Bobble
+## Game Photo
 ![image](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/assets/112554831/c06ad8dc-9a20-4b66-9255-5b0d3aec8eb7)
 ### Game Description
 
-## Sections Index
+# Sections Index
 1. Home
 
 2. [General Analysis](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/General-Analysis)
