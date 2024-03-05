@@ -13,6 +13,7 @@ Miquel Villarroya
 
 ## Sections Index
 1. Home
+
 2. [General Analysis](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/General-Analysis)
 3. [Design](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design)
 4. [UI](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/UI)
