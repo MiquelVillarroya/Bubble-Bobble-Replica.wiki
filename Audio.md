@@ -17,6 +17,37 @@ Click [here](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-B
 |[9. Game Over](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/Music/9_Game_Over.ogg)|Game Over Screen|<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/musicImages/9_Game_Over.png?raw=true" width="300">|
 
 # FX (Sound Effects)
+Here are listed all the sound effects of the game. They can be found [here](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Audio/FX) organized in folders by their category.
+
+## Intro Sounds
+* [Title](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Intro/CoinInsertedSFX.wav)
+* [Coin inserted](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Intro/TitleSFX.wav)
+
+## Character Sounds
+* []()
+* []()
+* []()
+* []()
+* []()
+* []()
+
+## Enemy Sounds
+* [One Enemy Killed](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Enemies/OneEnemyKilledSFX.wav)
+* [Two Enemies Killed](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Enemies/TwoEnemiesKilledSFX.wav)
+* [Multiple Enemies Killed](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Enemies/MultipleEnemiesKilledSFX.wav)
+* [Skull Monsuke](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Enemies/SkullMonsukeSFX.wav)
+* [Super Drunk Attack](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Enemies/SuperDrunkAtkSFX.wav)
+
+
+## Item Sounds
+* [Grab Fruit](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Items/GrabFruitSFX.wav)
+* [Grab Gem](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Items/GrabGemSFX.wav)
+* [Grab Big Food](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Items/BigFoodSFX.wav)
+* [Chack_nHeart](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Items/Chack_nHeartSFX.wav)
+
+## Ending Sounds
+* [All Cleared](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Ending/AllClearedSFX.wav)
+* [Halley's Comet](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Ending/HalleysCometSFX.wav)
 
 ## Sections Index
 1. [Home](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki)
