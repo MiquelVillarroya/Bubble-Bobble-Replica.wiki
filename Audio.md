@@ -1,4 +1,6 @@
 # Page content
+* [Game Music](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Audio/#game-music)
+* FX (Sound Effec[FX (Sound Effects)](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Audio/#fx-(sound-effects))
 
 # Game Music
 
