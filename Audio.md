@@ -1,6 +1,13 @@
 # Page content
 * [Game Music](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Audio/#game-music)
+
 * [FX (Sound Effects)](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Audio/#fx-sound-effects)
+  * [Intro Sounds](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Audio/#intro-sounds)
+
+  * [Character Sounds](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Audio/#character-sounds)
+  * [Enemy Sounds](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Audio/#enemy-sounds)
+  * [Item Sounds](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Audio/#item-sounds)
+  * [Ending Sounds](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Audio/#ending-sounds)
 
 # Game Music
 Click [here](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Audio/Music) to check the entire music folder
