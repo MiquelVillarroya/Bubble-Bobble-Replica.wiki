@@ -26,7 +26,7 @@ In the game, two dragons, Bub and Bob, set out on an adventure to rescue their g
 
  <img src="https://afterthecredits.net/media/image/77/2a/c6/bubble-bobble_title_1660x754px.jpg" width="750">  &nbsp; &nbsp; <img src="https://64.media.tumblr.com/ea2e19b451c8263d1cc8a5dc9225202e/tumblr_mrbh5seASs1sb6iwko1_1280.gif" width="390">
 
-## Sections Index
+# Sections Index
 1. Home
 
 2. [General Analysis](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/General-Analysis)
