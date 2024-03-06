@@ -3,6 +3,7 @@
 * [FX (Sound Effects)](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Audio/#fx-sound-effects)
 
 # Game Music
+Click [here](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Audio/Music) to check the entire music folder
 | Music Track | Scene | Where it plays |
 |-------------|-------|----------------|
 |[1. Introduction ~ Main Theme](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/Music/1_Introduction_Main_Theme.ogg)|Game start and gameplay|<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/musicImages/1Main_Theme.png?raw=true" width="300">|
