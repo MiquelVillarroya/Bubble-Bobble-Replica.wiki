@@ -24,12 +24,13 @@ Here are listed all the sound effects of the game. They can be found [here](http
 * [Coin inserted](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Intro/TitleSFX.wav)
 
 ## Character Sounds
-* []()
-* []()
-* []()
-* []()
-* []()
-* []()
+* [Jump](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Characters/JumpSFX.wav)
+* [Bubble Jump](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Characters/BubbleJumpSFX.wav)
+* [Bubble Attack](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Characters/BubbleAtkSFX.wav)
+* [Death](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Characters/DeathSFX.wav)
+* [Extend Bubble](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Characters/ExtendBubbleSFX.wav)
+* [Thunder Bubble](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Characters/ThunderBobbleSFX.wav)
+* [Water Bubble](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Characters/WaterBubbleSFX.wav)
 
 ## Enemy Sounds
 * [One Enemy Killed](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Enemies/OneEnemyKilledSFX.wav)
