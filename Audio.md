@@ -1,5 +1,9 @@
 # Page content
 
+# Game Music
+
+# FX (Sound Effects)
+
 ## Sections Index
 1. [Home](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki)
 
