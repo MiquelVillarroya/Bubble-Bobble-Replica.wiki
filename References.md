@@ -5,7 +5,7 @@ This page gathers the references used to collect information and resources to bu
 # Design section
 # UI section
 # Audio section
-* [https://downloads.khinsider.com/game-soundtracks/album/bubble-bobble-arcade](Khinsider) Bubble Bobble Video Game Music
+* [Khinsider](https://downloads.khinsider.com/game-soundtracks/album/bubble-bobble-arcade) Bubble Bobble Video Game Music
 # Art section
 
 ## Sections Index
