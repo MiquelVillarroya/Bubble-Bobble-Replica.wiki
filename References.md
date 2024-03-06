@@ -1,4 +1,12 @@
-This page gathers, by sections, the references used as a source to collect information and resources to build this wiki and the game
+This page gathers the references used to collect information and resources to build this wiki and the game tribute. The links to the information used are ordered by sections below.
+
+# Welcome page section
+# General analysis section
+# Design section
+# UI section
+# Audio section
+# Art section
+
 ## Sections Index
 1. [Home](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki)
 
