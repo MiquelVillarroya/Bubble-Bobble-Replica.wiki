@@ -5,8 +5,8 @@
 # Game Music
 | Music Track | Scene | Where it plays |
 |-------------|-------|----------------|
-||Game start and gameplay||
-||Hurry up event trigger||
+||Game start and gameplay|<img src="wikiResources/musicImages/1Main_Theme.png" width="300">|
+||Hurry up event trigger|<img src"" width="300">|
 ||Extend word completion||
 ||Secret Room||
 ||False Ending||
