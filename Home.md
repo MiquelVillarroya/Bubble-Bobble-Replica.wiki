@@ -24,7 +24,7 @@ _Bubble Bobble Logo_
 
 In the game, two dragons, Bub and Bob, set out on an adventure to rescue their girlfriends from a place called the Cave of Monsters, a descending dungeon full of creatures. Bub and Bob must defeat all enemies in each of the 100 levels by trapping them in bubbles, in addition of collecting bonus items which will provide them with higher scores.
 
- <img src="https://afterthecredits.net/media/image/77/2a/c6/bubble-bobble_title_1660x754px.jpg" width="700">  &nbsp; &nbsp; <img src="https://64.media.tumblr.com/ea2e19b451c8263d1cc8a5dc9225202e/tumblr_mrbh5seASs1sb6iwko1_1280.gif" width="390">
+ <img src="https://afterthecredits.net/media/image/77/2a/c6/bubble-bobble_title_1660x754px.jpg" width="700">  &nbsp; <img src="https://64.media.tumblr.com/ea2e19b451c8263d1cc8a5dc9225202e/tumblr_mrbh5seASs1sb6iwko1_1280.gif" width="390">
 
 # Sections Index
 1. Home
