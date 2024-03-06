@@ -3,6 +3,17 @@
 * [FX (Sound Effects)](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Audio/#fx-(sound-effects))
 
 # Game Music
+| Music Track | Scene | Where it plays |
+|-------------|-------|----------------|
+||Game start and gameplay||
+||Hurry up event trigger||
+||Extend word completion||
+||Secret Room||
+||False Ending||
+||Super Drunk boss battle||
+||Real Ending ||
+||Name Register screen||
+||Game Over Screen||
 
 # FX (Sound Effects)
 
