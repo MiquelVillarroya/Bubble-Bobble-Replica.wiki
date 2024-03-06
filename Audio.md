@@ -5,15 +5,15 @@
 # Game Music
 | Music Track | Scene | Where it plays |
 |-------------|-------|----------------|
-||Game start and gameplay|<img src="wikiResources/musicImages/1Main_Theme.png" width="300">|
-||Hurry up event trigger|<img src"" width="300">|
-||Extend word completion||
-||Secret Room||
-||False Ending||
-||Super Drunk boss battle||
-||Real Ending ||
-||Name Register screen||
-||Game Over Screen||
+|[1. Introduction ~ Main Theme](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/Music/1_Introduction_Main_Theme.ogg)|Game start and gameplay|<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/musicImages/1Main_Theme.png?raw=true" width="300">|
+|[2. Hurry! ~ Main Theme (faster)](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/Music/2_Hurry!_Main%20Theme__faster.ogg)|Hurry up event trigger|<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/assets/112554831/ba9f1ff4-f1d7-4185-a716-7bc75a1bea1b)" width="300">|
+|[3. Extend ~ Bonus Music](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/Music/3_Extend_Bonus_Music.ogg)|Extend word completion|<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/musicImages/3_Extend_Bonus.png?raw=true" width="300">|
+|[4. Secret Room](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/Music/4_Secret_Room.ogg)|Secret Room|<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/musicImages/4_Secret_Room.png?raw=true" width="300">|
+|[5. False Ending](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/Music/5_False_Ending.ogg)|False Ending|<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/musicImages/5_False_Ending.png?raw=true" width="300">|
+|[6. Super Drunk](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/Music/6_Super_Drunk.ogg)|Super Drunk boss battle|<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/musicImages/6_Super_Drunk.png?raw=true" width="300">|
+|[7. Real Ending](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/Music/7_Real_Ending.ogg)|Real Ending |<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/musicImages/7_Real_Ending.png?raw=true" width="300">|
+|[8. Name Register](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/Music/8_Name_Register.ogg)|Name Register screen|<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/musicImages/8_Name_Register.png?raw=true" width="300">|
+|[9. Game Over](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/Music/9_Game_Over.ogg)|Game Over Screen|<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/musicImages/9_Game_Over.png?raw=true" width="300">|
 
 # FX (Sound Effects)
 
