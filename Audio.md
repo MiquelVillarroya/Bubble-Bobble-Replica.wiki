@@ -57,7 +57,7 @@ Here are listed all the sound effects of the game. They can be found [here](http
 * [All Cleared](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Ending/AllClearedSFX.wav)
 * [Halley's Comet](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Ending/HalleysCometSFX.wav)
 
-## Sections Index
+# Sections Index
 1. [Home](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki)
 
 2. [General Analysis](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/General-Analysis)
