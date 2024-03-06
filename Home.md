@@ -1,6 +1,8 @@
 # Pamtumaca Studios Project 1: _Bubble Bobble_ tribute!
-MISSING: LOGO
-_Pamtumaca Studios logo_
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/assets/112554831/1ec33645-7e0c-430a-91fd-02077351d095" width="500">
+
+<br />_Pamtumaca Studios logo_
+
 # The Team
 Noa Pont
 * Art & Q&A
@@ -14,7 +16,7 @@ MISSING: PHOTO
 
 # Bubble Bobble
 ## Game Description
-Bubble Bobble is an action-platformer game developed and published by [Taito](https://ca.wikipedia.org/wiki/Taito_Corporation) for arcades in 1986, and later released for the NES, the Amiga and a large number of other consoles throughout the years.
+[Bubble Bobble](https://en.wikipedia.org/wiki/Bubble_Bobble_(video_game)) is an action-platformer game developed and published by [Taito](https://ca.wikipedia.org/wiki/Taito_Corporation) for arcades in 1986, and later released for the NES, the Amiga and a large number of other consoles throughout the years.
 
 In the game, two dragons, Bub and Bob, set out on an adventure to rescue their girlfriends from a place called the Cave of Monsters, a descending dungeon full of creatures. Bub and Bob must defeat all enemies in each of the 100 levels by trapping them in bubbles, in addition of collecting bonus items which will provide them with higher scores.
 
