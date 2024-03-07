@@ -12,7 +12,8 @@ Miquel Villarroya
 * Code & Management
 * [Keli11](https://github.com/MiquelVillarroya)
 ## Team photo
-MISSING: PHOTO<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/TeamPhoto.jpeg" width="500">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/TeamPhoto.jpeg" width="700">
+
 # Bubble Bobble
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/assets/112554831/b685e35e-3c0c-467f-bb5d-025d041a4de4)" width="500">
 
