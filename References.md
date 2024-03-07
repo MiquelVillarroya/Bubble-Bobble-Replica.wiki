@@ -1,14 +1,18 @@
 This page gathers the references used to collect information and resources to build this wiki and the game tribute. The links to the information used are ordered by sections below.
 
 # Home section
-[Bubble Bobble](https://en.wikipedia.org/wiki/Bubble_Bobble_(video_game)) page in Wikipedia
+* [Bubble Bobble](https://en.wikipedia.org/wiki/Bubble_Bobble_(video_game)) page in Wikipedia
+* [Taito Corporation](https://en.wikipedia.org/wiki/Taito) page in Wikipedia
 
-[Taito Corporation](https://en.wikipedia.org/wiki/Taito) page in Wikipedia
 # General analysis section
+
 # Design section
+
 # UI section
+
 # Audio section
 * [Khinsider](https://downloads.khinsider.com/game-soundtracks/album/bubble-bobble-arcade) Bubble Bobble Video Game Music
+
 # Art section
 
 ## Sections Index
