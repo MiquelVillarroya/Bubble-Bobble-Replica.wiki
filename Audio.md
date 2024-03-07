@@ -52,6 +52,7 @@ Here are listed all the sound effects of the game. They can be found [here](http
 * [Grab Gem](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Items/GrabGemSFX.wav)
 * [Grab Big Food](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Items/BigFoodSFX.wav)
 * [Chack_nHeart](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Items/Chack_nHeartSFX.wav)
+* [Grab Item](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Items/GrabItemSFX.wav)
 
 ## Ending Sounds
 * [All Cleared](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Audio/FX/Ending/AllClearedSFX.wav)
