@@ -37,4 +37,4 @@ In the game, two dragons, Bub and Bob, set out on an adventure to rescue their g
 7. [References](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/References)
 
 ***
-> Go [Up](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Home#page-content)
+> Go [Up](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki#pamtumaca-studios-project-1-bubble-bobble-tribute)
