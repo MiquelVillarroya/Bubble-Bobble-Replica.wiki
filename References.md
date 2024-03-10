@@ -23,7 +23,7 @@ This page gathers the references used to collect information and resources to bu
 * [Khinsider](https://downloads.khinsider.com/game-soundtracks/album/bubble-bobble-arcade) Bubble Bobble Video Game Music
 
 # Art section
-* [Sprite sheet](https://www.spriters-resource.com/arcade/bublbobl/sheet/14077/) semi-complete
+* [Sprite sheet](https://www.spriters-resource.com/arcade/bublbobl/sheet/14077/) (semi-complete)
 
 * [Levels and Secret Room](https://strategywiki.org/wiki/Bubble_Bobble/Levels_1-10) pngs
 
