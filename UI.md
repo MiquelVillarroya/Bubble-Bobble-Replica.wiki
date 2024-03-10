@@ -8,6 +8,12 @@
 # Workflow of menus
 
 # HUD Analysis
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/HUD.png" width="500">
+
+1. The number of the level. In this case, as it is the first level there is a number one. 
+2. The life points of the first player (and in the case of these screenshot, the only one)
+3. The highest score of the game.
+4. In this screenshot there is a text that alternates between “Insert a Coin” and “To Continue”, but in the case that we were playing the two player mode, in that place we would see the life points of the second player. 
 
 # UI Sprite sheet
 We have ordered the UI elements by the screen in which they appear and their type, for example, the sprites of the extend event are all in the same png file, as well as all the score numbers can be found together. [Here](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/UI) we have the folder with all the UI sprites divided into sections as mentioned. Moreover, below are listed and linked all the UI sprite sheets by type:
