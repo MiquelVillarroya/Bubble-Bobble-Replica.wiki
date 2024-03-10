@@ -11,13 +11,13 @@
 
 
 # History of the game
-The game was first released in arcades in the year 1986 and the exact date depends on the region, but it’s considered to have debuted in the latter half of the year. 
+The game was first released by [Taito Corporation](https://en.wikipedia.org/wiki/Taito) in arcades in the year 1986 and the exact date depends on the region, but it’s considered to have debuted in the latter half of the year. The Japanese company was founded in 1953 by [Micheal Kogan](https://en.wikipedia.org/wiki/Michael_Kogan), but it was not until 1973 that started developing video games.
 Arcade Version (1986):
 - The original arcade version was the first release and the foundation for the game's success. It featured the iconic gameplay with a multiplayer mode, in which you could control either Bub or Bob. 
-- Home Consoles: Due to the game's popularity, Bubble Bobble was adapted to numerous home gaming platforms, such as the Nintendo Entertainment System (NES), the Commodore 64, Atari ST, and various other systems.
+- Home Consoles: Due to the game's popularity, Bubble Bobble was adapted to numerous home gaming platforms, such as the Nintendo Entertainment System (NES), the Commodore 64, Atari ST, and various other systems. Each version had its little twists that made them a bit different from the arcade version.
 - Remakes: Bubble Bobble has seen multiple re-releases and remakes on modern platforms such as Nintendo Switch and mobile phones. 
 
-The success of Bubble Bobble on all the different platforms led to the creation of numerous sequels and spin-offs. These entries included Rainbow Islands, Bubble Symphony and Bubble Bobble Part 2. Each introduced new gameplay mechanics, characters, and levels while retaining the core bubble-bursting concept.
+The success of Bubble Bobble on all the different platforms led to the creation of numerous sequels and spin-offs. These entries included Rainbow Islands, Bubble Symphony and Bubble Bobble Part 2, each introducing new gameplay mechanics, characters, and levels while retaining the core bubble-bursting concept. The franchise has been present in a large repertory of consoles, from the PSP to the Nintendo Switch.
 
 
 # Sections Index
