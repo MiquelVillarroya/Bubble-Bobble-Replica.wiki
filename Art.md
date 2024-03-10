@@ -14,13 +14,13 @@
 # Mood Analysis and Concept Art
 
 # Sprites
-We have ordered the sprite in 4 sections: [Characters](), [Bubbles&Items](), [Enemies]() and UI](). In any case, you can find the entire sprite folder []().
+We have ordered the sprite in 4 sections: [Characters](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Characters), [Bubbles&Items](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Bubbles%26Items), [Enemies](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Enemies) and UI](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/UI). In any case, you can find the entire sprite folder [here](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites).
 ## Characters
-## Characters
+## Bubbles&Items
 
-## Characters
+## Enemies
 
-## Characters
+## UI
 
 # Level Art
 ## Level 1
