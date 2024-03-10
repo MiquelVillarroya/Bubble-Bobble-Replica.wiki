@@ -1,4 +1,16 @@
 # Page content
+* [Narrative structure]()
+
+* [Analysis of each level]()
+* [Gameplay]()
+* [Controls]()
+
+# Narrative structure
+# Analysis of each level
+
+# Gameplay
+
+# Controls
 
 # Sections Index
 1. [Home](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki)
