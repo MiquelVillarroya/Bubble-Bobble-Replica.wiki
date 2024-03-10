@@ -5,7 +5,7 @@
 * [History of the game](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/General-Analysis#history-of-the-game)
 
 # About the game
-Bubble Bobble is a 1986 Arcade game developed by Taito. It can be classified as an action platformer video game similar to [Don Doko Don](https://en.wikipedia.org/wiki/Don_Doko_Don) or [The Fairyland Story](https://en.wikipedia.org/wiki/The_Fairyland_Story) (both games also published by Taito), and even some of the first [Super Mario games](https://en.wikipedia.org/wiki/Super_Mario).
+Bubble Bobble is a 1986 Arcade game developed by Taito. It can be classified as an action-[platformer](https://en.wikipedia.org/wiki/Platformer) video game similar to [Don Doko Don](https://en.wikipedia.org/wiki/Don_Doko_Don) or [The Fairyland Story](https://en.wikipedia.org/wiki/The_Fairyland_Story) (both games also published by Taito), and even some of the first [Super Mario games](https://en.wikipedia.org/wiki/Super_Mario).
 
 <img src="https://fs-prod-cdn.nintendo-europe.com/media/images/10_share_images/games_15/nintendo_switch_download_software_1/2x1_NSwitchDS_ArcadeArchivesBubbleBobble_image1600w.jpg" width="400"><br />
 
