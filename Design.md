@@ -10,8 +10,8 @@
   * [Level 100](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/#level-100)
   * [Secret Room](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/#secret-room)
 
-* [Gameplay](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/gameplay)
-* [Controls](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/controls)
+* [Gameplay](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/#gameplay)
+* [Controls](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/#controls)
 
 # Narrative structure
 The game follows the adventures of two dragon brothers, Bub and Bob, who reside in the magical Cave of Monsters with their girlfriends, Betty and Patty. One day, the mischievous Super Drunk, the main enemy of the game, appears and kidnaps the dragon’s girlfriends, turning them into bubble-blowing dinosaurs and trapping them at the end of the Cave of Monsters.
