@@ -1,5 +1,8 @@
 # Page content
 * [Mood Analysis and Concept Art](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Art#mood-analysis-and-concept-art)
+  *[Mood Analysis]()
+
+  *[Concept Art]()
 
 * [Sprites](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Art#sprites)
 * [Level Art](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Art#level-art)
@@ -12,13 +15,14 @@
  * [Secret Room](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Art#secret-room)
 
 # Mood Analysis and Concept Art
-
+## Mood Analysis
 Bubble Bobble art was designed in order to create a charming and inviting atmosphere for the players, building a generally cute and humorous mood for the game. The developers of the game chose to use a palette of bright and cheerful colours, with a focus on pastel tones to generate this appealing art style.
 
 The character design of the main characters, Bub and Bob, contributes to the light-hearted aesthetic. With their round bodies, big eyes and endearing expressions, the dinosaurs convey a sense of innocence and friendliness. The enemies of the game also have somehow quirky designs, with exaggerated yet humorous expressions and colours that evoke a sense of warning so that we know that they are the enemies.<br />
 
 <img src="https://i.pinimg.com/originals/12/c3/1a/12c31a3858c4d4d8f0f21fe23b4c9ede.jpg" width="400"><br />
 
+## Concept Art
 We haven’t found any sketches of the initial concept art of the game, but it most likely includes illustrations that bring to life the various environments, characters, and elements of the game. However, we have found some other illustrations, such as those depicted below.
 
 <img src="https://flyers.arcade-museum.com/flyers_video/taito/28016001.jpg" width="400"> &nbsp;&nbsp;
