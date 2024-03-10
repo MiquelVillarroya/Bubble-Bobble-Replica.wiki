@@ -18,7 +18,7 @@ Bubble Bobble art was designed in order to create a charming and inviting atmosp
 The character design of the main characters, Bub and Bob, contributes to the light-hearted aesthetic. With their round bodies, big eyes and endearing expressions, the dinosaurs convey a sense of innocence and friendliness. The enemies of the game also have somehow quirky designs, with exaggerated yet humorous expressions and colours that evoke a sense of warning so that we know that they are the enemies. 
 
 We haven’t found any sketches of the initial concept art of the game, but it most likely includes illustrations that bring to life the various environments, characters, and elements of the game. However, we have found some other illustrations, such as those depicted below.
-<img src="https://flyers.arcade-museum.com/flyers_video/taito/png/28016001.png" width="400">
+<img src="https://flyers.arcade-museum.com/flyers_video/taito/28016001.jpg" width="400">
 _Bubble Bobble Arcade flyer_ __
 
 # Sprites
