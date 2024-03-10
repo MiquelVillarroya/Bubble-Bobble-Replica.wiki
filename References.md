@@ -18,6 +18,7 @@ This page gathers the references used to collect information and resources to bu
 * [Strategy Wiki](https://strategywiki.org/wiki/Bubble_Bobble/Walkthrough) of Bubble Bobble
 
 # UI section
+* [Sprite sheet](https://www.spriters-resource.com/arcade/bublbobl/sheet/14077/) (semi-complete)
 
 # Audio section
 * [Khinsider](https://downloads.khinsider.com/game-soundtracks/album/bubble-bobble-arcade) Bubble Bobble Video Game Music
