@@ -73,21 +73,27 @@ In the [UI](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bu
 In this section we have ordered the level art of all the levels we will be implementing. You can find a folder with all of them [here](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/LevelArt).
 
 ## Level 1
+A simple level with a simple platforming layout. A good one for a first level.
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/LevelArt/level1.png" width="400">
 
 ## Level 13
+A more elaborate scenario where the heart made out of platforms earns the protagonist. However, we should not ignore the bottom-top communicating holes, which are the first that appear in our game tribute.
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/LevelArt/level13.png" width="400">
 
 ## Level 40
+A level which combines the communication holes with a more elaborate platforming, under special circumstances is the level that allows us to enter the secret room
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/LevelArt/level40.png" width="400">
 
 ## Level 43
+Similar to level 13, this level combines the communicating holes with a central figure. This character is Chank'n, from another Taito game called Chank'n Pop.
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/LevelArt/level43.png" width="400">
 
 ## Level 100
+The final level where we face the Super Drunk Boss, it is composed of several platforms to reach the top of the levels, where we find the tools to defeat the boss.
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/LevelArt/level100.png" width="400">
 
 ## Secret Room
+A secret level full of goods accessed by achieving certain special conditions. Is quite different from other levels and has its own special art style.
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/LevelArt/secretRoom40.png" width="400">
 
 # Sections Index
