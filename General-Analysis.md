@@ -2,15 +2,15 @@
 * [About the game]()
 
 * [Technical Profile]()
-* [History of the game]()
+* [History of the game](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/General-Analysis#history-of-the-game)
 
 # About the game
 Bubble Bobble is a 1986 Arcade game developed by Taito. It can be classified as an action platformer video game similar to [Don Doko Don](https://en.wikipedia.org/wiki/Don_Doko_Don) or [The Fairyland Story](https://en.wikipedia.org/wiki/The_Fairyland_Story) (both games also published by Taito), and even some of the first [Super Mario](https://en.wikipedia.org/wiki/Super_Mario) games.
 
-When it was released it was a great success among the arcade games of the moment, achieving a large number of sales and very good reviews.
+When it was released it was a great success among the arcade games of the moment, achieving a large number of sales and very good reviews. Some important considerations include being, from April to June of 1987, the top-grossing arcade game in the UK, moreover, being the second most successful arcade game during November in Japan, a great achievement, taking into consideration that in the top spot was [Arkanoid](https://en.wikipedia.org/wiki/Arkanoid) ironically also from Taito.
 Its success was such that versions were later made for other home consoles, including the [NES](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System) and the [Sega Master System](https://en.wikipedia.org/wiki/Master_System).
 
-The popularity of Bubble Bobble has continued to be reflected throughout the history of video games as the franchise has come to live in many of the newest video game systems, as it is further explained at the [History of the Game]()
+The popularity of Bubble Bobble has continued to be reflected along the history of video games as the franchise has come to live in many of the newest video game systems, as is further explained in the [History of the Game](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/General-Analysis#history-of-the-game) section.
 
 
 # Technical Profile
