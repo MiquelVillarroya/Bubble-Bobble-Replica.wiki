@@ -15,7 +15,15 @@
 
 # Sprites
 We have ordered the sprite in 4 sections: [Characters](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Characters), [Bubbles&Items](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Bubbles%26Items), [Enemies](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Enemies) and [UI](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/UI). In any case, you can find the entire sprite folder [here](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites).
+
 ## Characters
+In the Character folder we can find the sprites for the two dragons, Bub and Bob, which we have separated into two sprite sheets, one while they are playable characters, and another for when they are carrying a sign, waiting to be controlled. We can also find the sprite sheet of their girlfriends, Betty and Patty.
+* [Playable Bob]() sprite sheet
+
+* [Playable Bub]() sprite sheet
+* [Sign Bob]() sprite sheet
+* [Sign Bub]() sprite sheet
+* [Betty and Patty]() sprite sheet
 ## Bubbles&Items
 
 ## Enemies
