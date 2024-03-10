@@ -57,6 +57,7 @@ In this section we have ordered the level art of all the levels we will be imple
 
 ## Level 1
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/LevelArt/level1.png" width="400">
+
 ## Level 13
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/LevelArt/level13.png" width="400">
 
