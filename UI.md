@@ -1,8 +1,8 @@
 # Page content
-* [Workflow of menus](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/UI/_edit#workflow-of-menus)
+* [Workflow of menus](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/UI/#workflow-of-menus)
 
-* [HUD Analysis](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/UI/_edit#hud-analysis)
-* [UI Sprite sheet](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/UI/_edit#ui-sprite-sheet)
+* [HUD Analysis](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/UI/#hud-analysis)
+* [UI Sprite sheet](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/UI/#ui-sprite-sheet)
 
 
 # Workflow of menus
@@ -41,7 +41,7 @@ After choosing your preferred game mode and pressing the start button, this scre
 
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/workflowOfMenus/WoM11.png" width="500">
 
-Then the first level of the game will automatically start. After this point, each time the player passes a level, there’s a vertical transition between them and a text like the one in the photography above (replacing the “1” for the number of the corresponding level).
+Then the first level of the game will automatically start. After this point, each time the player passes a level, there’s a vertical transition between them and a text like the one in the photograph above (replacing the “1” for the number of the corresponding level).
 
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/workflowOfMenus/WoM12.png" width="500">
 
