@@ -17,7 +17,7 @@ Arcade Version (1986):
 - Home Consoles: Due to the game's popularity, Bubble Bobble was adapted to numerous home gaming platforms, such as the Nintendo Entertainment System (NES), the Commodore 64, Atari ST, and various other systems. Each version had its little twists that made them a bit different from the arcade version.
 - Remakes: Bubble Bobble has seen multiple re-releases and remakes on modern platforms such as Nintendo Switch and mobile phones. 
 
-The success of Bubble Bobble on all the different platforms led to the creation of numerous sequels and spin-offs. These entries included Rainbow Islands, Bubble Symphony and Bubble Bobble Part 2, each introducing new gameplay mechanics, characters, and levels while retaining the core bubble-bursting concept. The franchise has been present in a large repertory of consoles, from the PSP to the Nintendo Switch.
+The success of Bubble Bobble on all the different platforms led to the creation of numerous [sequels and spin-offs](https://bubblebobble.fandom.com/wiki/Bubble_Bobble_Wiki). These entries included Rainbow Islands, Bubble Symphony and Bubble Bobble Part 2, each introducing new gameplay mechanics, characters, and levels while retaining the core bubble-bursting concept. The franchise has been present in a large repertory of consoles, from the PSP to the Nintendo Switch.
 
 
 # Sections Index
