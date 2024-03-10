@@ -29,6 +29,7 @@ Arcade Version (1986):
 The success of Bubble Bobble on all the different platforms led to the creation of numerous [sequels and spin-offs](https://bubblebobble.fandom.com/wiki/Bubble_Bobble_Wiki). These entries included Rainbow Islands, Bubble Symphony and Bubble Bobble Part 2, each introducing new gameplay mechanics, characters, and levels while retaining the core bubble-bursting concept. The franchise has been present in a large repertory of consoles, from the PSP to the Nintendo Switch.
 
 <img src="https://i.ytimg.com/vi/UgynBsgwSyI/maxresdefault.jpg" width="400">
+
 _Bubble Bobble adaptations throughout the years_
 
 # Sections Index
