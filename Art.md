@@ -58,10 +58,19 @@ In this section we have ordered the level art of all the levels we will be imple
 ## Level 1
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/LevelArt/level1.png" width="400">
 ## Level 13
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/LevelArt/level13.png" width="400">
+
 ## Level 40
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/LevelArt/level40.png" width="400">
+
 ## Level 43
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/LevelArt/level43.png" width="400">
+
 ## Level 100
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/LevelArt/level100.png" width="400">
+
 ## Secret Room
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/LevelArt/secretRoom40.png" width="400">
 
 # Sections Index
 1. [Home](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki)
