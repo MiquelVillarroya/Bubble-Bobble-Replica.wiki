@@ -1,10 +1,16 @@
 # Page content
-* G
+* [About the game]()
 
 * [Technical Profile]()
 * [History of the game]()
 
-# G
+# About the game
+Bubble Bobble is a 1986 Arcade game developed by Taito. It can be classified as an action platformer video game similar to [Don Doko Don](https://en.wikipedia.org/wiki/Don_Doko_Don) or [The Fairyland Story](https://en.wikipedia.org/wiki/The_Fairyland_Story) (both games also published by Taito), and even some of the first [Super Mario](https://en.wikipedia.org/wiki/Super_Mario) games.
+
+When it was released it was a great success among the arcade games of the moment, achieving a large number of sales and very good reviews.
+Its success was such that versions were later made for other home consoles, including the [NES](https://en.wikipedia.org/wiki/Nintendo_Entertainment_System) and the [Sega Master System](https://en.wikipedia.org/wiki/Master_System).
+
+The popularity of Bubble Bobble has continued to be reflected throughout the history of video games as the franchise has come to live in many of the newest video game systems, as it is further explained at the [History of the Game]()
 
 
 # Technical Profile
@@ -12,6 +18,7 @@
 
 # History of the game
 The game was first released by [Taito Corporation](https://en.wikipedia.org/wiki/Taito) in arcades in the year 1986 and the exact date depends on the region, but it’s considered to have debuted in the latter half of the year. The Japanese company was founded in 1953 by [Micheal Kogan](https://en.wikipedia.org/wiki/Michael_Kogan), but it was not until 1973 that started developing video games.
+
 <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Taito_logo.svg/1280px-Taito_logo.svg.png" width="400">
 
 Arcade Version (1986):
