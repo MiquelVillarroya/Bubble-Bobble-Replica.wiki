@@ -1,17 +1,17 @@
 # Page content
-* [Narrative structure](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/_edit#narrative-structure)
+* [Narrative structure](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/narrative-structure)
 
-* [Analysis of each level](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/_edit#analysis-of-each-level)
-  * [Level 1](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/_edit#level-1)
+* [Analysis of each level](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/analysis-of-each-level)
+  * [Level 1](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/level-1)
 
-  * [Level 13](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/_edit#level-13)
-  * [Level 40](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/_edit#level-40)
-  * [Level 43](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/_edit#level-43)
-  * [Level 100](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/_edit#level-100)
-  * [Secret Room](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/_edit#secret-room)
+  * [Level 13](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/level-13)
+  * [Level 40](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/level-40)
+  * [Level 43](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/level-43)
+  * [Level 100](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/level-100)
+  * [Secret Room](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/secret-room)
 
-* [Gameplay](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/_edit#gameplay)
-* [Controls](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/_edit#controls)
+* [Gameplay](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/gameplay)
+* [Controls](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/controls)
 
 # Narrative structure
 The game follows the adventures of two dragon brothers, Bub and Bob, who reside in the magical Cave of Monsters with their girlfriends, Betty and Patty. One day, the mischievous Super Drunk, the main enemy of the game, appears and kidnaps the dragon’s girlfriends, turning them into bubble-blowing dinosaurs and trapping them at the end of the Cave of Monsters.
