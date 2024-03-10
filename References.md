@@ -2,11 +2,22 @@ This page gathers the references used to collect information and resources to bu
 
 # Home section
 * [Bubble Bobble](https://en.wikipedia.org/wiki/Bubble_Bobble_(video_game)) page in Wikipedia
+
 * [Taito Corporation](https://en.wikipedia.org/wiki/Taito) page in Wikipedia
 
 # General analysis section
+* [Bubble Bobble](https://en.wikipedia.org/wiki/Bubble_Bobble_(video_game)) Wikipedia page
+
+* [Bubble Bobble](https://bubblebobble.fandom.com/wiki/Bubble_Bobble_Wiki) Wiki page
+* [Taito Corporation](https://en.wikipedia.org/wiki/Taito) Wikipedia page
+* [Technical Aspects](https://www.pixelatedarcade.com/games/bubble-bobble/techspecs) of the arcade cabinet
+* []()
+
 
 # Design section
+* [Adamdawes](https://adamdawes.com/retrogaming/bbguide/index.html) levels page
+
+* [Strategy Wiki](https://strategywiki.org/wiki/Bubble_Bobble/Walkthrough) of Bubble Bobble
 
 # UI section
 
