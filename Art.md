@@ -1,8 +1,8 @@
 # Page content
 * [Mood Analysis and Concept Art](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Art#mood-analysis-and-concept-art)
-  * [Mood Analysis]()
+  * [Mood Analysis](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Art#mood-analysis)
 
-  * [Concept Art]()
+  * [Concept Art](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Art#concept-art)
 
 * [Sprites](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Art#sprites)
 * [Level Art](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Art#level-art)
