@@ -33,6 +33,5 @@
 6. Art
 7. [References](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/References)
 
-
 ***
 > Go [Up](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Art#page-content)
