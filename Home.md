@@ -1,5 +1,5 @@
 # Pamtumaca Studios Project 1: _Bubble Bobble_ tribute!
-<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/assets/112554831/1ec33645-7e0c-430a-91fd-02077351d095" width="500">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/homeImages/logo%20pantumaca%20studios.png" width="500">
 
 <br />_Pamtumaca Studios logo_
 
@@ -12,7 +12,7 @@ Miquel Villarroya
 * Code & Management
 * [Keli11](https://github.com/MiquelVillarroya)
 ## Team photo
-<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/TeamPhoto.jpeg" width="700">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/homeImages/TeamPhoto.jpeg" width="700">
 
 # Bubble Bobble
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/assets/112554831/b685e35e-3c0c-467f-bb5d-025d041a4de4)" width="500">
