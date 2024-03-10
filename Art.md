@@ -17,9 +17,14 @@ Bubble Bobble art was designed in order to create a charming and inviting atmosp
 
 The character design of the main characters, Bub and Bob, contributes to the light-hearted aesthetic. With their round bodies, big eyes and endearing expressions, the dinosaurs convey a sense of innocence and friendliness. The enemies of the game also have somehow quirky designs, with exaggerated yet humorous expressions and colours that evoke a sense of warning so that we know that they are the enemies. 
 
+<img src="https://i.pinimg.com/originals/12/c3/1a/12c31a3858c4d4d8f0f21fe23b4c9ede.jpg" width="400">
+
 We haven’t found any sketches of the initial concept art of the game, but it most likely includes illustrations that bring to life the various environments, characters, and elements of the game. However, we have found some other illustrations, such as those depicted below.
+
 <img src="https://flyers.arcade-museum.com/flyers_video/taito/28016001.jpg" width="400">
-_Bubble Bobble Arcade flyer_ __
+<img src="https://flyers.arcade-museum.com/flyers_video/taito/28016001.jpg" width="400">
+
+_Bubble Bobble Arcade flyer_ _Arcade manual cover_
 
 # Sprites
 We have ordered the sprite in 4 sections: [Characters](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Characters), [Bubbles&Items](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Bubbles%26Items), [Enemies](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Enemies) and [UI](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/UI). In any case, you can find the entire sprite folder [here](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites).
