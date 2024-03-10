@@ -25,27 +25,40 @@ The levels also have a non-visible countdown timer that increases the complexity
 # Analysis of each level
 ## Level 1
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/level1.gif" width="400">
-<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/level1col.gif" width="400">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/level1col.png" width="400">
+
+As it is the first level from both the real game and our remake, it is really easy to pass, since it helps the player become familiar with the game mechanics. At the end of the level, when all the extra bubbles are burst, they give you cherries (700 points). 
 
 ## Level 13
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/level13.gif" width="400">
-<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/level13col.gif" width="400">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/level13col.png" width="400">
+
+Level 13 of the actual game is our second level and helps us introduce two new mechanics, the water bubbles and the bottom-top communicating holes. This level is also an easy one since the 5 Monsta enemies that are trapped inside the heart cannot leave and therefore there are only two that can make you lose lives. These trapped enemies are the ones that must be eliminated using the water bubbles from the top of the heart platform. When enemies are eliminated, they can drop both bananas (500 points) or cake (2000 points).
 
 ## Level 40
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/level40.gif" width="400">
-<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/level40col.gif" width="400">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/level40col.png" width="400">
+
+In this level we can find two Maitas and four Hidegons. It is an easy level with any new mechanics, but including the communicating holes. When you burst the enemies bubbles they can provide you with bananas (500 points), tangerines (400 points) or mushrooms (100 points), and at the end of the level when all the extra bubbles are burst they transform into Ujikintoki (900 points). If you reach this level with all the lives it will appear in the center of the level a silver door that will lead you to the secret room, explained subsequently. 
 
 ## Level 43
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/level43.gif" width="400">
-<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/level43col.gif" width="400">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/level43col.png" width="400">
+
+This level it's a little bit more difficult than the others because of the amount that different enemies that it has. It counts with two Monstas, two Maitas, two Hidegons and a Banebou. It also introduces the thunder bubble, which releases a lightning bolt when it is popped that travels across the game screen horizontally, killing all the enemies that it encounters. 
+When you burst an enemies bubble it can release either banana (500 points), tangerine (400 points) or pudding (2000 points).
 
 ## Level 100
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/level100.gif" width="400">
-<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/level100col.gif" width="400">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/level100col.png" width="400">
+
+This is the most difficult level as it is the final one. In this level, there are no extra bubbles, but instead, there is a special item, a lightning potion that lets you transform the bubbles that the dragon ejects into lightning bubbles so that you can kill Super Drunk, the boss, faster. Once you eliminate him, the two girls are rescued and the game finishes.
 
 ## Secret Room
-<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/secretRoom.gif" width="400">
-<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/secretRoomcol.gif" width="400">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/secretRoom.png" width="400">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/secretRoomCol.png" width="400">
+
+The secret room is a special level that appears after crossing the silver door on level 40. In this level, you can collect a large amount of gems and you can also read a secret message written in Bub and Bob’s language. You can still die in this level, because if it takes you too long to pick up all the diamonds, a secret monster called Rascal appears. 
 
 # Gameplay
 
