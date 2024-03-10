@@ -17,7 +17,7 @@
 We have ordered the sprite in 4 sections: [Characters](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Characters), [Bubbles&Items](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Bubbles%26Items), [Enemies](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Enemies) and [UI](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/UI). In any case, you can find the entire sprite folder [here](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites).
 
 ## Characters
-In the Character folder, we can find the sprites for the two dragons, Bub and Bob, which we have separated into two sprite sheets, one while they are playable characters, and another for when they are carrying a sign, waiting to be controlled. We can also find the sprite sheet of their girlfriends, Betty and Patty.
+In the [Character](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Characters) folder, we can find the sprites for the two dragons, Bub and Bob, which we have separated into two sprite sheets, one while they are playable characters, and another for when they are carrying a sign, waiting to be controlled. We can also find the sprite sheet of their girlfriends, Betty and Patty.
 * [Playable Bub](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/Characters/bubMoveSprite.png) sprite sheet
 
 * [Playable Bob](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/Characters/bobMoveSprite.png) sprite sheet
@@ -26,13 +26,13 @@ In the Character folder, we can find the sprites for the two dragons, Bub and Bo
 * [Betty and Patty](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/Characters/girlfriendsSprite.png) sprite sheet
 
 ## Bubbles&Items
-The Bubbles&Items folder only contains two sprite sheets, redundantly, for the Bubbles and for the Items
+The [Bubbles&Items](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Bubbles%26Items) folder only contains two sprite sheets, redundantly, for the Bubbles and for the Items
 * [Bubbles](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/Bubbles%26Items/bubbles.png) sprite sheet
 
 * [Items](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/Bubbles%26Items/items.png)sprite sheet
 
 ## Enemies
-In the Enemies folder, we can find the sprite sheets for all the enemies that will be appearing in the implemented levels, which include: Banebou, Hidegons, Maita, Monsta & Skel Monsta, Rascal, Super Drunk, and finally, Zenchan.
+In the [Enemies](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Enemies) folder, we can find the sprite sheets for all the enemies that will be appearing in the implemented levels, which include: Banebou, Hidegons, Maita, Monsta & Skel Monsta, Rascal, Super Drunk, and finally, Zenchan.
 * [Banebou](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/Enemies/banebouSprite.png) sprite sheet
 
 * [Hidegons](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/Enemies/hidegonsSprite.png) sprite sheet
@@ -43,7 +43,7 @@ In the Enemies folder, we can find the sprite sheets for all the enemies that wi
 * [Zenchan](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/Enemies/zenchanSprite.png) sprite sheet
 
 ## UI
-In the UI folder we can find the corresponding sprite sheets ordered by their appearance and their type, we can find sprite sheets for the extend event, the intro & gameplay, the ending, the scores, the standard font and the number font.
+In the [UI](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/UI) folder we can find the corresponding sprite sheets ordered by their appearance and their type, we can find sprite sheets for the extend event, the intro & gameplay, the ending, the scores, the standard font and the number font.
 * [Intro & Gameplay](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/UI/intro_gameplaySprite.png) sprite sheet
 
 * [Ending](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/UI/endingSprite.png) sprite sheet
