@@ -53,7 +53,10 @@ In the [UI](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bu
 * [Number Font](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/UI/numberPadSprite.png) sprite sheet
 
 # Level Art
+In this section we have ordered the level art of all the levels we will be implementing. You can find a folder with all of them [here](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/LevelArt).
+
 ## Level 1
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/LevelArt/level1.png" width="400">
 ## Level 13
 ## Level 40
 ## Level 43
