@@ -12,8 +12,9 @@
   * [Collisions note](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/_edit#collisions-note)
 
 * [Gameplay](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design/#gameplay)
-  * [Items](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design#items)
+  * [Bubbles](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design#bubbles)
 
+  * [Items](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design#items)
   * [Enemies](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design#enemies)
   * [Food](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design#foods)
   * [Extend event](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Design#extend-event)
@@ -76,6 +77,13 @@ The scheme of the collision would look like this:
 
 # Gameplay
 Bub and Bob, the dragon protagonists can move horizontally across the screen and also jump to the different platforms. Although the characteristic mechanic is the ability to shoot bubbles to trap enemies. To defeat those enemies, the player has to burst the bubble in which it is trapped by colliding with them.
+
+## Bubbles
+The main aspect of the game, which are the bubbles, also count on some mechanics that modify their behaviour, in our game we have added two of them:
+| Image | Bubble | Effect |
+|-------|--------|--------|
+|<img src="https://cdn.wikimg.net/en/strategywiki/images/4/42/Bubble_Bobble_bubble_water.png" width="70">|Water bubble|It releases a cascade of water that travels vertically through the level. If an enemy is touched by the water, it will die automatically, and once the water drains this enemies will drop blue diamonds. Bub and Bob can also be transported by water, but it’s not harmful for them|
+|<img src="https://cdn.wikimg.net/en/strategywiki/images/5/5f/Bubble_Bobble_bubble_lightning.png" width="70">|Lightning bubble|It releases a lightning that crosses horizontally the screen. If the lightning touches an enemy, it is instantly killed and it releases a yellow diamond|
 
 ## Items
 There are several items that can enhance the dragon’s bubble abilities, such as movement speed and bubble-shooting, here we depict the most common ones that are those we will include in our game:
