@@ -19,6 +19,7 @@ The character design of the main characters, Bub and Bob, contributes to the lig
 
 <img src="https://i.pinimg.com/originals/12/c3/1a/12c31a3858c4d4d8f0f21fe23b4c9ede.jpg" width="400">
 
+
 We haven’t found any sketches of the initial concept art of the game, but it most likely includes illustrations that bring to life the various environments, characters, and elements of the game. However, we have found some other illustrations, such as those depicted below.
 
 <img src="https://flyers.arcade-museum.com/flyers_video/taito/28016001.jpg" width="400"> &nbsp;&nbsp;
