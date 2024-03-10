@@ -35,3 +35,6 @@ In the game, two dragons, Bub and Bob, set out on an adventure to rescue their g
 5. [Audio](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Audio)
 6. [Art](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Art)
 7. [References](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/References)
+
+***
+> Go [Up](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Home#page-content)
