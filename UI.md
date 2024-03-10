@@ -7,6 +7,25 @@
 
 # Workflow of menus
 
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/workflowOfMenus/WoM1_7.png" width="500">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/workflowOfMenus/WoM2.png" width="500">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/workflowOfMenus/WoM3.png" width="500">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/workflowOfMenus/WoM4.png" width="500">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/workflowOfMenus/WoM5.png" width="500">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/workflowOfMenus/WoM6.png" width="500">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/workflowOfMenus/WoM1_7.png" width="500">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/workflowOfMenus/WoM8.png" width="500">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/workflowOfMenus/WoM9.png" width="500">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/workflowOfMenus/WoM10.png" width="500">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/workflowOfMenus/WoM11.png" width="500">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/workflowOfMenus/WoM12.png" width="500">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/workflowOfMenus/WoM13.png" width="500">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/workflowOfMenus/WoM14.png" width="500">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/workflowOfMenus/WoM15.png" width="500">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/workflowOfMenus/WoM16.png" width="500">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/workflowOfMenus/WoM17.png" width="500">
+<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/workflowOfMenus/WoM18.png" width="500">
+
 # HUD Analysis
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/UIImages/HUD.png" width="500">
 
