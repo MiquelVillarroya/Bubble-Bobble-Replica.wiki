@@ -81,15 +81,18 @@ A more elaborate scenario where the heart made out of platforms earns the protag
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/LevelArt/level13.png" width="400">
 
 ## Level 40
-A level which combines the communication holes with a more elaborate platforming, under special circumstances is the level that allows us to enter the secret room
+A level which combines the communication holes with a more elaborate platforming, under special circumstances is the level that allows us to enter the secret room.
+
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/LevelArt/level40.png" width="400">
 
 ## Level 43
 Similar to level 13, this level combines the communicating holes with a central figure. This character is Chank'n, from another Taito game called Chank'n Pop.
+
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/LevelArt/level43.png" width="400">
 
 ## Level 100
 The final level where we face the Super Drunk Boss, it is composed of several platforms to reach the top of the levels, where we find the tools to defeat the boss.
+
 <img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/LevelArt/level100.png" width="400">
 
 ## Secret Room
