@@ -67,3 +67,6 @@ Here are listed all the sound effects of the game. They can be found [here](http
 5. Audio
 6. [Art](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Art)
 7. [References](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/References)
+
+***
+> Go [Up](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Audio#page-content)
