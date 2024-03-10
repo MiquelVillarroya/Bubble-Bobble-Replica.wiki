@@ -12,7 +12,8 @@
 
 # History of the game
 The game was first released by [Taito Corporation](https://en.wikipedia.org/wiki/Taito) in arcades in the year 1986 and the exact date depends on the region, but it’s considered to have debuted in the latter half of the year. The Japanese company was founded in 1953 by [Micheal Kogan](https://en.wikipedia.org/wiki/Michael_Kogan), but it was not until 1973 that started developing video games.
-<img scr="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Taito_logo.svg/1280px-Taito_logo.svg.png" width="400">
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Taito_logo.svg/1280px-Taito_logo.svg.png" width="400">
+
 Arcade Version (1986):
 - The original arcade version was the first release and the foundation for the game's success. It featured the iconic gameplay with a multiplayer mode, in which you could control either Bub or Bob. 
 - Home Consoles: Due to the game's popularity, Bubble Bobble was adapted to numerous home gaming platforms, such as the Nintendo Entertainment System (NES), the Commodore 64, Atari ST, and various other systems. Each version had its little twists that made them a bit different from the arcade version.
