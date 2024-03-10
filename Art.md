@@ -24,7 +24,7 @@ We haven’t found any sketches of the initial concept art of the game, but it m
 <img src="https://flyers.arcade-museum.com/flyers_video/taito/28016001.jpg" width="400">
 <img src="https://flyers.arcade-museum.com/flyers_video/taito/28016001.jpg" width="400">
 
-_Bubble Bobble Arcade flyer_ &nbsp;&nbsp;&nbsp; _Arcade manual cover_
+_Bubble Bobble Arcade flyer_ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; _Arcade manual cover_
 
 # Sprites
 We have ordered the sprite in 4 sections: [Characters](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Characters), [Bubbles&Items](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Bubbles%26Items), [Enemies](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Enemies) and [UI](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/UI). In any case, you can find the entire sprite folder [here](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites).
