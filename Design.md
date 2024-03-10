@@ -71,18 +71,29 @@ The scheme of the collision would look like this:
 Bub and Bob, the dragon protagonists can move horizontally across the screen and also jump to the different platforms. Although the characteristic mechanic is the ability to shoot bubbles to trap enemies. To defeat those enemies, the player has to burst the bubble in which it is trapped by colliding with them.
 
 ## Items
-There are several items that can enhance the dragon’s bubble abilities, such as movement speed and bubble-shooting. 
-| Item | Appearance | Effect | Photo |
-|------|------------|--------|-------|
-|Pink candy|Appears after blowing 35 or more bubbles|Extends the distance that the player’s bubbles travel |<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/Gameplay/pinkCandy.png" width="100">|
-|Blue candy|Appears after blowing 35 or more regular bubbles|Increases the speed of the player’s bubbles|<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/Gameplay/blueCandy.png" width="100">|
-|Yellow candy|Appears after jumping 35 or more times|Increases the firing rate of the player’s bubble|<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/Gameplay/yellowCandy.png" width="100">|
-|Shoes|Appears after the player has travelled a distance equivalent to the width of the screen 15 times|Increases the player movement speed|<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/Gameplay/shoe.png" width="100">|
-|Clock|Appears after popping 12 thunder bubbles|It lets you stop time for a fixed period, leaving all the enemies immobile|<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/Gameplay/clock.png" width="100">|
+There are several items that can enhance the dragon’s bubble abilities, such as movement speed and bubble-shooting, here we depict the most common ones that are those we will include in our game:
+
+| Photo | Item | Appearance | Effect |
+|-------|------------|--------|
+|<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/Gameplay/pinkCandy.png" width="100">|Pink candy|Appears after blowing 35 or more bubbles|Extends the distance that the player’s bubbles travel |
+|<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/Gameplay/blueCandy.png" width="100">|Blue candy|Appears after blowing 35 or more regular bubbles|Increases the speed of the player’s bubbles|
+|<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/Gameplay/yellowCandy.png" width="100">|Yellow candy|Appears after jumping 35 or more times|Increases the firing rate of the player’s bubble|
+|Increases the player movement speed|<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/Gameplay/shoe.png" width="100">|Shoes|Appears after the player has travelled a distance equivalent to the width of the screen 15 times|
+|<img src="https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/wikiResources/designImages/Gameplay/clock.png" width="100">|Clock|Appears after popping 12 thunder bubbles|It lets you stop time for a fixed period, leaving all the enemies immobile|
 
 ## Enemies
-There are numerous type of enemies in this game, that exhibit various different movements and patterns:
+There are numerous types of enemies in this game that exhibit various different movements and patterns, those are the ones that appear in our project:
 
+| Photo | Name | Behaviour |
+|-------|------|-----------|
+|<img src="https://cdn.wikimg.net/en/strategywiki/images/f/f6/Bubble_Bobble_enemy_Zen-Chan.gif" width="100">|Zen-Chan|It’s the most common enemy of the game and it doesn’t have many unique abilities. Their attack consists of jumping and charging at their opponent|
+|<img src="https://cdn.wikimg.net/en/strategywiki/images/f/f1/Bubble_Bobble_enemy_Mighta.gif" width="100">|Maita|Maita’s main attack consists in shooting projectiles with it’s magic powers to attack the player.|
+|<img src="https://cdn.wikimg.net/en/strategywiki/images/1/19/Bubble_Bobble_enemy_Monsta.gif" width="100">|Monsta|Monsta’s ability to fly is the most distinctive feature. They change direction when they collide with walls and cause damage to the player when they touch him|
+|<img src="https://cdn.wikimg.net/en/strategywiki/images/4/49/Bubble_Bobble_enemy_Banebou.gif" width="100">|Banebou|Banebou’s main ability is i’ts capacity to move really fast using the spring attached to their body, but they don’t have other specific offensive techniques|
+|<img src="https://cdn.wikimg.net/en/strategywiki/images/b/b5/Bubble_Bobble_enemy_Hidegons.gif" width="100">|Hidegon|Hidegon is able to throw fireballs to the player and also move faster than the other enemies.|
+|<img src="https://cdn.wikimg.net/en/strategywiki/images/8/83/Bubble_Bobble_enemy_Skel_Monster.gif" width="100">|Skel-Monsta|It appears when the player takes too long to complete the level. It cannot be defeated by the player. It disappears when completing the level or when the player gets hit by any means|
+|<img src="https://cdn.wikimg.net/en/strategywiki/images/1/17/Bubble_Bobble_enemy_Rascal.gif" width="100">|Rascal|Behaves the same way than the Skel-Monsta, but it only appears when the players take too long to complete the secret room|
+|<img src="https://cdn.wikimg.net/en/strategywiki/images/9/97/Bubble_Bobble_enemy_Super_Drunk.gif" width="100">|Super Drunk|It’s the final boss of the game. It attacks you by throwing rushes of whiskey bottle that damages the player if it is touched|
 
 # Controls
 - **Movement**: Bub and Bob are controlled using the arcade joystick. Players navigate the dragons horizontally across the screen, jumping between platforms and avoiding enemies. In our game, as it won’t be played in an arcade machine, the controls for moving the dragon Bub horizontally will be A and D and for Bob it will be Right and Left Arrow. 
