@@ -14,6 +14,13 @@
 # Mood Analysis and Concept Art
 
 # Sprites
+We have ordered the sprite in 4 sections: [Characters](), [Bubbles&Items](), [Enemies]() and UI](). In any case, you can find the entire sprite folder []().
+## Characters
+## Characters
+
+## Characters
+
+## Characters
 
 # Level Art
 ## Level 1
