@@ -61,6 +61,8 @@ In the [Enemies](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studi
 
 ## UI
 In the [UI](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/UI) folder we can find the corresponding sprite sheets ordered by their appearance and their type, we can find sprite sheets for the extend event, the intro & gameplay, the ending, the scores, the standard font and the number font.
+
+
 * [Intro & Gameplay](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/UI/intro_gameplaySprite.png) sprite sheet
 
 * [Ending](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/blob/main/resources/Art/Sprites/UI/endingSprite.png) sprite sheet
