@@ -35,4 +35,4 @@
 
 
 ***
-> Go [Go Up](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Art#page-content)
+> Go [Up](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/Art#page-content)
