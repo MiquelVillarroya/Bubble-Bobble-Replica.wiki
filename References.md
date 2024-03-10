@@ -11,8 +11,6 @@ This page gathers the references used to collect information and resources to bu
 * [Bubble Bobble](https://bubblebobble.fandom.com/wiki/Bubble_Bobble_Wiki) Wiki page
 * [Taito Corporation](https://en.wikipedia.org/wiki/Taito) Wikipedia page
 * [Technical Aspects](https://www.pixelatedarcade.com/games/bubble-bobble/techspecs) of the arcade cabinet
-* []()
-
 
 # Design section
 * [Adamdawes](https://adamdawes.com/retrogaming/bbguide/index.html) levels page
