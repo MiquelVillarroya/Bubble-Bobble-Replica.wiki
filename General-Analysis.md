@@ -1,7 +1,7 @@
 # Page content
-* [About the game]()
+* [About the game](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/General-Analysis#about-the-game)
 
-* [Technical Profile]()
+* [Technical Profile](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/General-Analysis#technical-profile)
 * [History of the game](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki/General-Analysis#history-of-the-game)
 
 # About the game
@@ -28,6 +28,8 @@ Arcade Version (1986):
 
 The success of Bubble Bobble on all the different platforms led to the creation of numerous [sequels and spin-offs](https://bubblebobble.fandom.com/wiki/Bubble_Bobble_Wiki). These entries included Rainbow Islands, Bubble Symphony and Bubble Bobble Part 2, each introducing new gameplay mechanics, characters, and levels while retaining the core bubble-bursting concept. The franchise has been present in a large repertory of consoles, from the PSP to the Nintendo Switch.
 
+<img src="https://i.ytimg.com/vi/UgynBsgwSyI/maxresdefault.jpg" width="400">
+_Bubble Bobble adaptations throughout the years_
 
 # Sections Index
 1. [Home](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/wiki)
