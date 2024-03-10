@@ -13,6 +13,14 @@
 
 # Mood Analysis and Concept Art
 
+Bubble Bobble art was designed in order to create a charming and inviting atmosphere for the players, building a generally cute and humorous mood for the game. The developers of the game chose to use a palette of bright and cheerful colours, with a focus on pastel tones to generate this appealing art style.
+
+The character design of the main characters, Bub and Bob, contributes to the light-hearted aesthetic. With their round bodies, big eyes and endearing expressions, the dinosaurs convey a sense of innocence and friendliness. The enemies of the game also have somehow quirky designs, with exaggerated yet humorous expressions and colours that evoke a sense of warning so that we know that they are the enemies. 
+
+We haven’t found any sketches of the initial concept art of the game, but it most likely includes illustrations that bring to life the various environments, characters, and elements of the game. However, we have found some other illustrations, such as those depicted below.
+<img src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fflyers.arcade-museum.com%2Fvideogames%2Fshow%2F3812&psig=AOvVaw3go8uvheeU3T-RsIndzwuI&ust=1710154475128000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCLCPw4LE6YQDFQAAAAAdAAAAABAD" width="400">
+_Bubble Bobble Arcade flyer_ __
+
 # Sprites
 We have ordered the sprite in 4 sections: [Characters](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Characters), [Bubbles&Items](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Bubbles%26Items), [Enemies](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/Enemies) and [UI](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites/UI). In any case, you can find the entire sprite folder [here](https://github.com/MiquelVillarroya/Project-I---Pamtumaca-Studios-Bubble-Bobble-/tree/main/resources/Art/Sprites).
 
