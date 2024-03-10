@@ -21,7 +21,7 @@ The popularity of Bubble Bobble has continued to be reflected along the history 
 
 # Technical Profile
 Bubble Bobble originally ran on various arcade platforms, including Taito’s own hardware. The Taito’s Bubble Bobble Arcade was an upright arcade machine with a raster screen type of display and was placed horizontally.  The resolution of these first arcade machines was low, of about 224x256 px, and it could run at 60fps. 
-
+(https://miarcade.com/wp-content/uploads/2023/03/maquina-arcade-upright-bubble-bobble.png)
 
 As a sound hardware, it used a [Yamaha YM2203 @ 3.0 MHz](https://www.pixelatedarcade.com/tech_attributes/overview/arcade/yamaha-ym2203-3-0-mhz/) chip with the capability of using mono or stereo sound. As a CPU it used either a Zilog Z80 @3.0 MHz or two Zilog Z80 @6.0 MHz, and as a MCU, a Motorola M6801 @ 4.0 MHz. 
 The machine had a joystick and two buttons per player, and it could hold a total of 2 players simultaneously.
